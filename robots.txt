@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://recue.town76labs.com/sitemap.xml

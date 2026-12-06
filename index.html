@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Recue — AI voice reminders for iPhone</title>
+<meta name="description" content="Just speak. Say it the way you'd say it to a friend, and Recue turns one sentence into every reminder in it.">
+<link rel="canonical" href="https://recue.town76labs.com/">
+<link rel="alternate" hreflang="en" href="https://recue.town76labs.com/">
+<link rel="alternate" hreflang="tr" href="https://recue.town76labs.com/tr/">
+<link rel="alternate" hreflang="x-default" href="https://recue.town76labs.com/">
+<meta name="theme-color" content="#0B0B0C">
+<meta name="color-scheme" content="dark">
+<meta name="apple-itunes-app" content="app-id=6758917525">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Recue">
+<meta property="og:title" content="Recue — AI voice reminders for iPhone">
+<meta property="og:description" content="Just speak. Say it the way you'd say it to a friend, and Recue turns one sentence into every reminder in it.">
+<meta property="og:url" content="https://recue.town76labs.com/">
+<meta property="og:image" content="https://recue.town76labs.com/assets/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Inter';font-style:normal;font-display:swap;font-weight:100 900;src:url(assets/fonts/inter-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter';font-style:normal;font-display:swap;font-weight:100 900;src:url(assets/fonts/inter-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+img{height:auto}
+body{margin:0;background:#0B0B0C}
+a{color:inherit}a:hover{color:inherit;opacity:.82}
+summary::-webkit-details-marker,.strip::-webkit-scrollbar{display:none}
+.hero{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);column-gap:48px}
+.said{min-height:92px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 24px;align-items:center}
+@container (min-width:861px){.lead-visual{order:-1}.stick{position:sticky;top:48px}}
+@container (max-width:860px){
+.hero{grid-template-columns:minmax(0,1fr)}
+.navlinks{display:none!important}
+.said{min-height:124px;text-align:center}
+.side{margin-top:0!important}
+.row{grid-template-columns:minmax(0,1fr)}
+}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.drift{animation:none!important}}
+</style>
+<script>window.RECUE_HERO={"words": "I need to drop off the dry cleaning tomorrow at eight and I have a dentist appointment at one", "word": 340, "labels": ["Tap to remember", "Listening…", "Got it, thinking…", "Here's what I got"]};</script>
+<script src="assets/orb.js" defer></script>
+<script src="assets/hero.js" defer></script>
+</head>
+<body>
+<div style="container-type:inline-size;background:#0B0B0C;color:#F5F5F5;font-family:Inter, -apple-system, system-ui, sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden">
+
+<header style="max-width:1368px;margin:0 auto;box-sizing:border-box;padding:0 clamp(20px,4.5cqw,64px);height:clamp(64px,6.4cqw,92px);display:flex;align-items:center;justify-content:space-between;gap:16px">
+<a href="#top" aria-label="Recue home" style="font-size:clamp(25px,2.1cqw,30px);font-weight:700;letter-spacing:-0.04em;text-decoration:none">recue</a>
+<nav aria-label="Main" style="display:flex;align-items:center;gap:36px;font-size:15px;font-weight:500">
+<div class="navlinks" style="display:flex;gap:36px">
+<a href="#understands" style="color:#A1A1A6;text-decoration:none">How it works</a>
+<a href="#features" style="color:#A1A1A6;text-decoration:none">Features</a>
+<a href="#privacy" style="color:#A1A1A6;text-decoration:none">Privacy</a>
+</div>
+<a href="https://apps.apple.com/app/apple-store/id6758917525?pt=121649044&amp;ct=landing&amp;mt=8" style="display:inline-flex;align-items:center;height:44px;padding:0 22px;border-radius:22px;background:#F5F5F5;color:#0B0B0C;font-weight:600;text-decoration:none">Download</a>
+</nav>
+</header>
+
+<section id="top" style="max-width:1368px;margin:0 auto;box-sizing:border-box;padding:clamp(20px,3.6cqw,56px) clamp(20px,4.5cqw,64px) clamp(56px,6cqw,96px)">
+<div class="hero" style="row-gap:clamp(28px,3.6cqw,52px)">
+<div>
+<p style="margin:0;display:flex;align-items:center;gap:10px;font-size:15px;font-weight:500;color:#A1A1A6"><span style="width:8px;height:8px;border-radius:4px;background:#E5484D"></span>AI voice reminders for iPhone</p>
+<h1 style="margin:22px 0 0;font-size:clamp(42px,6.1cqw,88px);line-height:0.95;font-weight:700;letter-spacing:-0.05em">Just speak.<br>Recue handles it.</h1>
+<p style="margin:clamp(18px,2cqw,28px) 0 0;max-width:500px;font-size:clamp(17px,1.5cqw,21px);line-height:1.5;color:#A1A1A6">Say it the way you'd say it to a friend. Recue turns one sentence into every reminder in it.</p>
+<a href="https://apps.apple.com/app/apple-store/id6758917525?pt=121649044&amp;ct=landing&amp;mt=8" style="margin-top:clamp(24px,2.4cqw,34px);display:block;width:fit-content"><img src="assets/app-store-badge-en.svg" alt="Download on the App Store" style="display:block;height:clamp(52px,4.5cqw,64px)"></a>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 44%, rgba(255,255,255,0.075), rgba(255,255,255,0) 64%)">
+<canvas id="orb" width="760" height="760" aria-hidden="true" style="width:clamp(150px,26cqw,380px);height:clamp(150px,26cqw,380px);display:block"></canvas>
+<p aria-hidden="true" style="margin:6px 0 0;font-size:clamp(17px,1.55cqw,22px);font-weight:600;letter-spacing:-0.01em" id="hero-label">Here's what I got</p>
+</div>
+<div aria-hidden="true" style="align-self:end;min-width:0">
+<p class="said" style="margin:0;font-size:clamp(22px,2.4cqw,34px);line-height:1.32;font-weight:600;letter-spacing:-0.025em;color:#8A8A90"><span id="hero-head">“I need to drop off the dry cleaning tomorrow at eight and I have a dentist appointment at one”</span> <span id="hero-tail" style="color:#F5F5F5"></span></p>
+<canvas id="wave" width="1760" height="240" style="margin-top:14px;width:100%;height:clamp(52px,8.4cqw,120px);display:block;-webkit-mask-image:linear-gradient(90deg, transparent, #000 34%);mask-image:linear-gradient(90deg, transparent, #000 34%)"></canvas>
+</div>
+<div style="align-self:end;display:flex;flex-direction:column;gap:12px">
+<div id="card1" style="transition:opacity 420ms ease, transform 420ms ease;opacity:1;transform:translateY(0px);display:flex;align-items:center;gap:14px;min-height:74px;box-sizing:border-box;padding:12px 18px;border-radius:22px;background:#1A1A1C;border:1px solid #2E2E31">
+<span aria-hidden="true" style="flex:none;width:44px;height:44px;border-radius:13px;background:#232326;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F5F5F5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path></svg></span>
+<span style="flex:1;min-width:0"><span style="display:block;font-size:18px;font-weight:600">Drop Off Dry Cleaning</span><span style="display:block;margin-top:2px;font-size:15px;color:#A1A1A6">Tomorrow · 8:00 AM</span></span>
+</div>
+<div id="card2" style="transition:opacity 420ms ease, transform 420ms ease;opacity:1;transform:translateY(0px);display:flex;align-items:center;gap:14px;min-height:74px;box-sizing:border-box;padding:12px 18px;border-radius:22px;background:#1A1A1C;border:1px solid #2E2E31">
+<span aria-hidden="true" style="flex:none;width:44px;height:44px;border-radius:13px;background:#232326;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F5F5F5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path></svg></span>
+<span style="flex:1;min-width:0"><span style="display:block;font-size:18px;font-weight:600">Dentist Appointment</span><span style="display:block;margin-top:2px;font-size:15px;color:#A1A1A6">Tomorrow · 1:00 PM</span></span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="understands" style="border-top:1px solid #1F1F22">
+<div style="max-width:1368px;margin:0 auto;box-sizing:border-box;padding:clamp(72px,9cqw,140px) clamp(20px,4.5cqw,64px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:clamp(36px,5cqw,80px);align-items:start">
+<div class="stick">
+<h2 style="text-wrap:balance;margin:0;font-size:clamp(38px,5.4cqw,78px);line-height:1;font-weight:700;letter-spacing:-0.045em">Say it<br>your way.</h2>
+<p style="margin:clamp(18px,2cqw,28px) 0 0;max-width:460px;font-size:clamp(17px,1.5cqw,21px);line-height:1.5;color:#A1A1A6">No forms. No date pickers. Recue's AI gets what you mean: a time from now, a day by name, a repeat, even one thing timed off another.</p>
+</div>
+<div>
+<p style="margin:0 0 14px;display:flex;justify-content:space-between;font-size:13px;font-weight:600;letter-spacing:0.1em;color:#8A8A90"><span>YOU SAY</span><span>RECUE SETS</span></p>
+<div class="row" style="padding:24px 0;border-top:1px solid #2E2E31"><p style="text-wrap:balance;margin:0;font-size:clamp(19px,2cqw,27px);line-height:1.3;font-weight:600;letter-spacing:-0.02em;color:#8A8A90">“Call mom <span style="color:#F5F5F5;white-space:nowrap">in 15 minutes</span>”</p><span style="justify-self:start;display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:14px;background:#1A1A1C;border:1px solid #2E2E31;font-size:16px;font-weight:600;white-space:nowrap">Today · 6:45 PM</span></div>
+<div class="row" style="padding:24px 0;border-top:1px solid #2E2E31"><p style="text-wrap:balance;margin:0;font-size:clamp(19px,2cqw,27px);line-height:1.3;font-weight:600;letter-spacing:-0.02em;color:#8A8A90">“Pay the rent <span style="color:#F5F5F5;white-space:nowrap">tomorrow morning</span>”</p><span style="justify-self:start;display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:14px;background:#1A1A1C;border:1px solid #2E2E31;font-size:16px;font-weight:600;white-space:nowrap">Tomorrow · 9:00 AM</span></div>
+<div class="row" style="padding:24px 0;border-top:1px solid #2E2E31"><p style="text-wrap:balance;margin:0;font-size:clamp(19px,2cqw,27px);line-height:1.3;font-weight:600;letter-spacing:-0.02em;color:#8A8A90">“Dinner with Sara <span style="color:#F5F5F5;white-space:nowrap">Friday at 8 PM</span>”</p><span style="justify-self:start;display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:14px;background:#1A1A1C;border:1px solid #2E2E31;font-size:16px;font-weight:600;white-space:nowrap">Fri · 8:00 PM</span></div>
+<div class="row" style="padding:24px 0;border-top:1px solid #2E2E31"><p style="text-wrap:balance;margin:0;font-size:clamp(19px,2cqw,27px);line-height:1.3;font-weight:600;letter-spacing:-0.02em;color:#8A8A90">“Take my vitamins <span style="color:#F5F5F5;white-space:nowrap">every day at 9 AM</span>”</p><span style="justify-self:start;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:14px;background:#1A1A1C;border:1px solid #2E2E31;font-size:16px;font-weight:600;white-space:nowrap"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m17 2 4 4-4 4"></path><path d="M3 11v-1a4 4 0 0 1 4-4h14"></path><path d="m7 22-4-4 4-4"></path><path d="M21 13v1a4 4 0 0 1-4 4H3"></path></svg>Daily · 9:00 AM</span></div>
+<div class="row" style="padding:24px 0;border-top:1px solid #2E2E31;border-bottom:1px solid #2E2E31"><p style="text-wrap:balance;margin:0;font-size:clamp(19px,2cqw,27px);line-height:1.3;font-weight:600;letter-spacing:-0.02em;color:#8A8A90">“My flight is <span style="color:#F5F5F5;white-space:nowrap">tomorrow at 6 PM</span>, remind me <span style="color:#F5F5F5;white-space:nowrap">2 hours before</span>”</p><span style="justify-self:start;display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:14px;background:#1A1A1C;border:1px solid #2E2E31;font-size:16px;font-weight:600;white-space:nowrap">Tomorrow · 4:00 PM</span></div>
+</div>
+</div>
+</section>
+
+<section id="features" style="border-top:1px solid #1F1F22">
+<div style="max-width:1368px;margin:0 auto;box-sizing:border-box;padding:clamp(72px,9cqw,140px) clamp(20px,4.5cqw,64px)">
+<h2 style="text-wrap:balance;margin:0;max-width:900px;font-size:clamp(38px,5.4cqw,78px);line-height:1;font-weight:700;letter-spacing:-0.045em">Reminds you until it's done.</h2>
+<div style="margin-top:clamp(36px,4.6cqw,72px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:20px">
+
+<div style="box-sizing:border-box;padding:clamp(22px,3cqw,40px);border-radius:36px;background:#141416;border:1px solid #232326;display:flex;flex-direction:column;gap:32px">
+<div aria-hidden="true" style="width:100%;max-width:430px;margin:0 auto;display:flex;flex-direction:column;gap:10px">
+<div style="padding:14px;border-radius:22px;background:#232326;display:flex;gap:12px;align-items:flex-start">
+<span style="flex:none;width:40px;height:40px;box-sizing:border-box;border-radius:10px;background:#0B0B0C;border:1px solid #3A3A3D;color:#FFFFFF;font-size:10px;font-weight:700;letter-spacing:-0.03em;display:flex;align-items:center;justify-content:center">recue</span>
+<span style="flex:1;min-width:0"><span style="display:flex;justify-content:space-between;font-size:13px;color:#A1A1A6"><span style="font-weight:600">RECUE</span><span>now</span></span><span style="display:block;margin-top:3px;font-size:16px;font-weight:600">Dentist Appointment</span><span style="display:block;margin-top:1px;font-size:15px;color:#A1A1A6">1:00 PM</span></span>
+</div>
+<div style="border-radius:18px;background:#232326;overflow:hidden;font-size:16px">
+<div style="padding:13px 16px;border-bottom:1px solid #2E2E31">Done</div>
+<div style="padding:13px 16px;border-bottom:1px solid #2E2E31">In 15 min</div>
+<div style="padding:13px 16px;border-bottom:1px solid #2E2E31">In 1 hour</div>
+<div style="padding:13px 16px">Tomorrow</div>
+</div>
+<div style="margin-top:10px;display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;color:#A1A1A6;font-variant-numeric:tabular-nums">
+<span style="color:#F5F5F5">1:00 PM</span><span style="flex:1;height:1px;background:#3A3A3D"></span><span>1:05 PM</span><span style="flex:1;height:1px;background:#3A3A3D"></span><span>1:10 PM</span>
+</div>
+</div>
+<div style="margin-top:auto">
+<h3 style="margin:0;font-size:clamp(24px,2.2cqw,30px);line-height:1.15;font-weight:700;letter-spacing:-0.03em">Missed it? It rings again.</h3>
+<p style="margin:10px 0 0;font-size:17px;line-height:1.5;color:#A1A1A6">Recue reminds you again 5 and 10 minutes later. Snooze right from the notification: in 15 minutes, in an hour, or tomorrow.</p>
+</div>
+</div>
+
+<div style="box-sizing:border-box;padding:clamp(22px,3cqw,40px);border-radius:36px;background:#141416;border:1px solid #232326;display:flex;flex-direction:column;gap:32px">
+<div aria-hidden="true" style="width:100%;max-width:430px;margin:0 auto;box-sizing:border-box;padding:12px 20px 20px;border-radius:28px;background:#1A1A1C;border:1px solid #2E2E31">
+<span style="display:block;width:36px;height:5px;margin:0 auto 14px;border-radius:3px;background:#3A3A3D"></span>
+<p style="margin:0;font-size:20px;font-weight:700;letter-spacing:-0.02em">Left from today</p>
+<p style="margin:6px 0 0;font-size:14px;line-height:1.4;color:#A1A1A6">2 reminders are still open.</p>
+<div style="margin-top:14px;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;border:1px solid #2E2E31"><span style="flex:1;min-width:0"><span style="display:block;font-size:15px;font-weight:600">Pick Up The Package</span><span style="display:block;font-size:13px;color:#A1A1A6">Today · 6:30 PM</span></span><span style="flex:none;width:22px;height:22px;box-sizing:border-box;border-radius:11px;border:1.5px solid #6E6E73"></span></div>
+<div style="margin-top:8px;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;border:1px solid #2E2E31"><span style="flex:1;min-width:0"><span style="display:block;font-size:15px;font-weight:600">Water The Plants</span><span style="display:block;font-size:13px;color:#A1A1A6">Today · 8:00 PM</span></span><span style="flex:none;width:22px;height:22px;box-sizing:border-box;border-radius:11px;border:1.5px solid #6E6E73"></span></div>
+<div style="margin-top:14px;height:50px;border-radius:25px;background:#F5F5F5;color:#0B0B0C;font-size:15px;font-weight:600;display:flex;align-items:center;justify-content:center">Move all to tomorrow</div>
+</div>
+<div style="margin-top:auto">
+<h3 style="margin:0;font-size:clamp(24px,2.2cqw,30px);line-height:1.15;font-weight:700;letter-spacing:-0.03em">An evening check-in.</h3>
+<p style="margin:10px 0 0;font-size:17px;line-height:1.5;color:#A1A1A6">If something from today is still open, you get one notification in the evening. Check it off or move it to tomorrow.</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="widgets" style="border-top:1px solid #1F1F22">
+<div style="max-width:1368px;margin:0 auto;box-sizing:border-box;padding:clamp(72px,9cqw,140px) clamp(20px,4.5cqw,64px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:clamp(36px,5cqw,80px);align-items:center">
+<div>
+<h2 style="text-wrap:balance;margin:0;font-size:clamp(38px,5.4cqw,78px);line-height:1;font-weight:700;letter-spacing:-0.045em">One tap<br>away.</h2>
+<p style="margin:clamp(18px,2cqw,28px) 0 0;max-width:460px;font-size:clamp(17px,1.5cqw,21px);line-height:1.5;color:#A1A1A6">Put Recue on your Home Screen. Tap a circle and the reminder is done, without opening the app. Tap Speak and Recue is listening.</p>
+<ul style="margin:clamp(24px,2.6cqw,36px) 0 0;padding:0;list-style:none;max-width:460px;display:flex;flex-direction:column">
+<li style="display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-top:1px solid #2E2E31;font-size:17px"><span style="font-weight:600;white-space:nowrap">Lock Screen</span><span style="color:#A1A1A6;text-align:right">Your next reminder at a glance</span></li>
+<li style="display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-top:1px solid #2E2E31;font-size:17px"><span style="font-weight:600;white-space:nowrap">Control Center</span><span style="color:#A1A1A6;text-align:right">One press and it's listening</span></li>
+<li style="display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-top:1px solid #2E2E31;border-bottom:1px solid #2E2E31;font-size:17px"><span style="font-weight:600;white-space:nowrap">Action button</span><span style="color:#A1A1A6;text-align:right">Press it and start talking</span></li>
+</ul>
+</div>
+<div class="lead-visual" aria-hidden="true" style="box-sizing:border-box;padding:clamp(24px,4cqw,56px) clamp(16px,3cqw,40px);border-radius:40px;background:linear-gradient(160deg,#25272E 0%,#121317 58%,#08080A 100%)">
+<div style="max-width:354px;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px">
+<div style="aspect-ratio:1;box-sizing:border-box;padding:14px;border-radius:26px;background:#1A1A1C;display:flex;flex-direction:column;align-items:center">
+<canvas id="orb-widget" width="240" height="240" style="width:80px;height:80px;display:block"></canvas>
+<span style="margin-top:4px;font-size:13px;line-height:17px;font-weight:600">Tap and speak</span>
+<span style="margin-top:auto;align-self:stretch;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis"><span style="font-weight:600">6:30 PM</span> <span style="color:#A1A1A6">Pick Up The Package</span></span>
+</div>
+<div style="aspect-ratio:1;box-sizing:border-box;padding:16px;border-radius:26px;background:#1A1A1C;display:flex;flex-direction:column">
+<span style="display:flex;align-items:center;justify-content:space-between"><span style="font-size:11px;font-weight:600;letter-spacing:0.06em;color:#A1A1A6">TODAY</span><span style="width:28px;height:28px;border-radius:14px;background:#F5F5F5;display:flex;align-items:center;justify-content:center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0B0B0C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><path d="M12 19v3"></path></svg></span></span>
+<span style="margin-top:6px;font-size:28px;line-height:32px;font-weight:700;letter-spacing:-0.03em;font-variant-numeric:tabular-nums">6:30 PM</span>
+<span style="margin-top:2px;font-size:15px;line-height:19px;font-weight:600">Pick Up The Package</span>
+<span style="margin-top:auto;font-size:12px;color:#A1A1A6">+2 reminders</span>
+</div>
+<div style="grid-column:span 2;box-sizing:border-box;padding:16px;border-radius:26px;background:#1A1A1C">
+<div style="display:flex;align-items:center;justify-content:space-between;height:28px"><span style="font-size:11px;font-weight:600;letter-spacing:0.06em;color:#A1A1A6">TODAY <span style="color:#8A8A90">3</span></span><span style="display:inline-flex;align-items:center;gap:5px;height:28px;padding:0 12px;border-radius:14px;background:#F5F5F5;color:#0B0B0C;font-size:13px;font-weight:600"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><path d="M12 19v3"></path></svg>Speak</span></div>
+<div style="margin-top:8px;display:flex;align-items:center;gap:10px;height:32px"><span style="flex:none;width:20px;height:20px;box-sizing:border-box;border-radius:10px;border:1.5px solid #6E6E73"></span><span style="flex:1;min-width:0;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Pick Up The Package</span><span style="font-size:13px;color:#A1A1A6;font-variant-numeric:tabular-nums">6:30 PM</span></div>
+<div style="display:flex;align-items:center;gap:10px;height:32px"><span style="flex:none;width:20px;height:20px;box-sizing:border-box;border-radius:10px;border:1.5px solid #6E6E73"></span><span style="flex:1;min-width:0;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Water The Plants</span><span style="font-size:13px;color:#A1A1A6;font-variant-numeric:tabular-nums">8:00 PM</span></div>
+<div style="display:flex;align-items:center;gap:10px;height:32px"><span style="flex:none;width:20px;height:20px;border-radius:10px;background:#F5F5F5;display:flex;align-items:center;justify-content:center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0B0B0C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span><span style="flex:1;min-width:0;font-size:15px;font-weight:600;color:#8A8A90;text-decoration:line-through;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Call Mom</span><span style="font-size:13px;color:#8A8A90">Done</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="app" style="border-top:1px solid #1F1F22">
+<div style="max-width:1368px;margin:0 auto;box-sizing:border-box;padding:clamp(72px,9cqw,140px) clamp(20px,4.5cqw,64px) 0;display:flex;flex-direction:column;align-items:center;text-align:center">
+<h2 style="text-wrap:balance;margin:0;font-size:clamp(38px,5.4cqw,78px);line-height:1;font-weight:700;letter-spacing:-0.045em">Every reminder.<br>In its place.</h2>
+<p style="margin:clamp(18px,2cqw,28px) 0 0;max-width:560px;font-size:clamp(17px,1.5cqw,21px);line-height:1.5;color:#A1A1A6">Overdue, today, tomorrow and later, or your month in calendar view. Your reminders show in your iPhone Calendar too.</p>
+</div>
+<div class="strip" style="overflow-x:auto;scrollbar-width:none;padding:clamp(36px,4.6cqw,72px) clamp(20px,4.5cqw,64px) clamp(72px,9cqw,140px)">
+<div style="display:flex;gap:clamp(16px,2.4cqw,36px);width:max-content;margin:0 auto;align-items:flex-start">
+<div class="side" style="flex:none;margin-top:56px;width:clamp(212px,21cqw,290px);box-sizing:border-box;padding:7px;border-radius:44px;background:#1A1A1C;box-shadow:inset 0 0 0 1px #3A3A3D"><img width="780" height="1688" loading="lazy" decoding="async" src="assets/en-listening.webp" alt="Recue listening: the words so far in large type, a red waveform under them" style="display:block;width:100%;border-radius:37px"></div>
+<div style="flex:none;width:clamp(212px,21cqw,290px);box-sizing:border-box;padding:7px;border-radius:44px;background:#1A1A1C;box-shadow:inset 0 0 0 1px #3A3A3D"><img width="780" height="1688" loading="lazy" decoding="async" src="assets/en-reminders.webp" alt="The Reminders list: overdue, today and tomorrow" style="display:block;width:100%;border-radius:37px"></div>
+<div class="side" style="flex:none;margin-top:56px;width:clamp(212px,21cqw,290px);box-sizing:border-box;padding:7px;border-radius:44px;background:#1A1A1C;box-shadow:inset 0 0 0 1px #3A3A3D"><img width="780" height="1688" loading="lazy" decoding="async" src="assets/en-result.webp" alt="Two reminders from one sentence, ready to save" style="display:block;width:100%;border-radius:37px"></div>
+</div>
+</div>
+</section>
+
+<section id="languages" style="border-top:1px solid #1F1F22;padding:clamp(72px,9cqw,140px) 0">
+<div style="max-width:1368px;margin:0 auto;box-sizing:border-box;padding:0 clamp(20px,4.5cqw,64px)">
+<h2 style="text-wrap:balance;margin:0;font-size:clamp(38px,5.4cqw,78px);line-height:1;font-weight:700;letter-spacing:-0.045em">Speak your language.</h2>
+<p style="margin:clamp(18px,2cqw,28px) 0 0;max-width:560px;font-size:clamp(17px,1.5cqw,21px);line-height:1.5;color:#A1A1A6">English, Turkish, German, Spanish, Italian, French and many more. Pick your voice language once and just talk.</p>
+</div>
+<div aria-hidden="true" style="margin-top:clamp(36px,4.6cqw,72px);overflow:hidden;font-size:clamp(40px,7cqw,104px);line-height:1.12;font-weight:700;letter-spacing:-0.045em;white-space:nowrap">
+<div class="drift" style="display:flex;gap:0.5em;padding-right:0.5em;width:max-content;animation:drift 44s linear infinite"><span>English</span><span style="color:#3A3A3D">Türkçe</span><span>Deutsch</span><span style="color:#3A3A3D">Español</span><span>Italiano</span><span style="color:#3A3A3D">Français</span><span>English</span><span style="color:#3A3A3D">Türkçe</span><span>Deutsch</span><span style="color:#3A3A3D">Español</span><span>Italiano</span><span style="color:#3A3A3D">Français</span></div>
+<div class="drift" style="display:flex;gap:0.5em;padding-right:0.5em;width:max-content;animation:drift 52s linear infinite reverse"><span style="color:#3A3A3D">Nederlands</span><span>日本語</span><span style="color:#3A3A3D">العربية</span><span>한국어</span><span style="color:#3A3A3D">हिन्दी</span><span>Nederlands</span><span style="color:#3A3A3D">日本語</span><span>العربية</span><span style="color:#3A3A3D">한국어</span><span>हिन्दी</span><span style="color:#3A3A3D">Nederlands</span><span>日本語</span><span style="color:#3A3A3D">العربية</span><span>한국어</span><span style="color:#3A3A3D">हिन्दी</span><span>Nederlands</span><span style="color:#3A3A3D">日本語</span><span>العربية</span><span style="color:#3A3A3D">한국어</span><span>हिन्दी</span></div>
+</div>
+</section>
+
+<section id="duo" style="border-top:1px solid #1F1F22">
+<div style="max-width:1368px;margin:0 auto;box-sizing:border-box;padding:clamp(72px,9cqw,140px) clamp(20px,4.5cqw,64px);display:flex;flex-direction:column;align-items:center;text-align:center">
+<h2 style="text-wrap:balance;margin:0;font-size:clamp(38px,5.4cqw,78px);line-height:1;font-weight:700;letter-spacing:-0.045em">Made for iPhone Duo.</h2>
+<p style="margin:clamp(18px,2cqw,28px) 0 0;max-width:560px;font-size:clamp(17px,1.5cqw,21px);line-height:1.5;color:#A1A1A6">On the cover display and the large inner display, where what you just said sits beside all your reminders.</p>
+<div style="margin-top:clamp(36px,4.6cqw,72px);width:100%;max-width:1000px;box-sizing:border-box;padding:clamp(5px,0.7cqw,9px);border-radius:clamp(20px,3cqw,42px);background:#1A1A1C;box-shadow:inset 0 0 0 1px #3A3A3D"><img width="1902" height="1338" loading="lazy" decoding="async" src="assets/en-duo.webp" alt="Recue on the iPhone Duo inner display: two new reminders on the left, the Reminders list on the right" style="display:block;width:100%;border-radius:clamp(15px,2.4cqw,33px)"></div>
+</div>
+</section>
+
+<section id="privacy" style="border-top:1px solid #1F1F22">
+<div style="max-width:1368px;margin:0 auto;box-sizing:border-box;padding:clamp(72px,9cqw,140px) clamp(20px,4.5cqw,64px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:clamp(36px,5cqw,80px);align-items:start">
+<div>
+<h2 style="text-wrap:balance;margin:0;font-size:clamp(38px,5.4cqw,78px);line-height:1;font-weight:700;letter-spacing:-0.045em">Your reminders stay on your device.</h2>
+<a href="privacy-policy.html" style="margin-top:clamp(20px,2.2cqw,30px);display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:17px;font-weight:600;text-decoration:none">Read the privacy policy <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+</div>
+<ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column">
+<li style="padding:22px 0;border-top:1px solid #2E2E31;font-size:clamp(18px,1.7cqw,22px);font-weight:600;letter-spacing:-0.01em">No account required<span style="display:block;margin-top:4px;font-size:16px;font-weight:400;letter-spacing:0;color:#A1A1A6">Start using Recue immediately.</span></li>
+<li style="padding:22px 0;border-top:1px solid #2E2E31;font-size:clamp(18px,1.7cqw,22px);font-weight:600;letter-spacing:-0.01em">Stored on your iPhone<span style="display:block;margin-top:4px;font-size:16px;font-weight:400;letter-spacing:0;color:#A1A1A6">Reminders are stored locally on your device.</span></li>
+<li style="padding:22px 0;border-top:1px solid #2E2E31;font-size:clamp(18px,1.7cqw,22px);font-weight:600;letter-spacing:-0.01em">Never used for ads<span style="display:block;margin-top:4px;font-size:16px;font-weight:400;letter-spacing:0;color:#A1A1A6">Your voice and reminders are never used for ads.</span></li>
+<li style="padding:22px 0;border-top:1px solid #2E2E31;border-bottom:1px solid #2E2E31;font-size:clamp(18px,1.7cqw,22px);font-weight:600;letter-spacing:-0.01em">Online only to understand you<span style="display:block;margin-top:4px;font-size:16px;font-weight:400;letter-spacing:0;color:#A1A1A6">Internet is required only for speech recognition.</span></li>
+</ul>
+</div>
+</section>
+
+<section id="faq" style="border-top:1px solid #1F1F22">
+<div style="max-width:860px;margin:0 auto;box-sizing:border-box;padding:clamp(72px,9cqw,140px) clamp(20px,4.5cqw,64px)">
+<h2 style="text-wrap:balance;margin:0;font-size:clamp(38px,5.4cqw,78px);line-height:1;font-weight:700;letter-spacing:-0.045em">Questions</h2>
+<div style="margin-top:clamp(28px,3.6cqw,52px);border-top:1px solid #2E2E31">
+<details style="border-bottom:1px solid #2E2E31"><summary style="list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:22px 0;font-size:clamp(18px,1.7cqw,22px);font-weight:600;letter-spacing:-0.01em">Do I need an account?<svg aria-hidden="true" style="flex:none" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A1A1A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><p style="margin:0;padding:0 0 24px;max-width:640px;font-size:17px;line-height:1.55;color:#A1A1A6">No. Download Recue and start talking. There's nothing to sign up for.</p></details>
+<details style="border-bottom:1px solid #2E2E31"><summary style="list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:22px 0;font-size:clamp(18px,1.7cqw,22px);font-weight:600;letter-spacing:-0.01em">Can I say several things at once?<svg aria-hidden="true" style="flex:none" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A1A1A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><p style="margin:0;padding:0 0 24px;max-width:640px;font-size:17px;line-height:1.55;color:#A1A1A6">Yes. Say everything in one breath. Recue creates a separate reminder for each thing, each with its own time.</p></details>
+<details style="border-bottom:1px solid #2E2E31"><summary style="list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:22px 0;font-size:clamp(18px,1.7cqw,22px);font-weight:600;letter-spacing:-0.01em">Can I start without opening the app?<svg aria-hidden="true" style="flex:none" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A1A1A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><p style="margin:0;padding:0 0 24px;max-width:640px;font-size:17px;line-height:1.55;color:#A1A1A6">Yes. Add the Speak widget, or put Recue on the Lock Screen, in Control Center or on the Action button. One press and it's listening.</p></details>
+<details style="border-bottom:1px solid #2E2E31"><summary style="list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:22px 0;font-size:clamp(18px,1.7cqw,22px);font-weight:600;letter-spacing:-0.01em">Is Recue free?<svg aria-hidden="true" style="flex:none" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A1A1A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><p style="margin:0;padding:0 0 24px;max-width:640px;font-size:17px;line-height:1.55;color:#A1A1A6">You can try Recue free. After the trial, a subscription unlocks unlimited voice reminders. The App Store shows the price for your country.</p></details>
+<details style="border-bottom:1px solid #2E2E31"><summary style="list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:22px 0;font-size:clamp(18px,1.7cqw,22px);font-weight:600;letter-spacing:-0.01em">Which devices are supported?<svg aria-hidden="true" style="flex:none" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A1A1A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary><p style="margin:0;padding:0 0 24px;max-width:640px;font-size:17px;line-height:1.55;color:#A1A1A6">iPhone with iOS 17 or later, including iPhone Duo.</p></details>
+</div>
+</div>
+</section>
+
+<section style="border-top:1px solid #1F1F22">
+<div style="max-width:1368px;margin:0 auto;box-sizing:border-box;padding:clamp(72px,9cqw,140px) clamp(20px,4.5cqw,64px);display:flex;flex-direction:column;align-items:center;text-align:center;background:radial-gradient(circle at 50% 26%, rgba(255,255,255,0.07), rgba(255,255,255,0) 46%)">
+<canvas id="orb-end" width="480" height="480" aria-hidden="true" style="width:clamp(130px,14cqw,200px);height:clamp(130px,14cqw,200px);display:block"></canvas>
+<h2 style="text-wrap:balance;margin:clamp(20px,2.4cqw,36px) 0 0;font-size:clamp(42px,6.4cqw,92px);line-height:0.95;font-weight:700;letter-spacing:-0.05em">Never miss<br>what matters.</h2>
+<a href="https://apps.apple.com/app/apple-store/id6758917525?pt=121649044&amp;ct=landing&amp;mt=8" style="margin-top:clamp(28px,3cqw,44px);display:block"><img src="assets/app-store-badge-en.svg" alt="Download on the App Store" style="display:block;height:clamp(52px,4.5cqw,64px)"></a>
+</div>
+</section>
+
+<footer style="border-top:1px solid #1F1F22">
+<div style="max-width:1368px;margin:0 auto;box-sizing:border-box;padding:32px clamp(20px,4.5cqw,64px) 44px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;font-size:15px;color:#A1A1A6">
+<div style="display:flex;align-items:center;gap:16px"><span style="font-size:22px;font-weight:700;letter-spacing:-0.04em;color:#F5F5F5">recue</span><span>© 2026 Town76 Labs LLC</span></div>
+<nav aria-label="Footer" style="display:flex;flex-wrap:wrap;gap:8px 28px">
+<a href="privacy-policy.html" style="text-decoration:none">Privacy Policy</a>
+<a href="support.html" style="text-decoration:none">Support</a>
+<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" style="text-decoration:none">Terms of Use</a>
+<a href="mailto:info@town76labs.com" style="text-decoration:none">info@town76labs.com</a>
+<a href="tr/" lang="tr" style="text-decoration:none;font-weight:600;color:#F5F5F5">Türkçe</a>
+</nav>
+<p style="flex-basis:100%;margin:0;font-size:13px;line-height:1.5;color:#8A8A90">Apple, the Apple logo, and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
