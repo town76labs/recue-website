@@ -46,7 +46,9 @@ summary::-webkit-details-marker,.strip::-webkit-scrollbar{display:none}
 }
 @keyframes drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.drift{animation:none!important}}
+@container (max-width:860px){.topnav{gap:18px!important}}
 </style>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-lang]');if(a){try{localStorage.setItem('recue-lang',a.getAttribute('data-lang'))}catch(_){}}});</script>
 <script>window.RECUE_HERO={"words": "Yarın saat 11:00’de vize randevum var bunu bana 1 saat önceden hatırlat bir de akşam eve giderken markete uğramam lazım", "word": 285, "labels": ["Hatırlamak için dokun", "Dinliyorum…", "Anladım, düşünüyorum…", "İşte yakaladıklarım"]};</script>
 <script src="../assets/orb.js" defer></script>
 <script src="../assets/hero.js" defer></script>
@@ -56,12 +58,13 @@ summary::-webkit-details-marker,.strip::-webkit-scrollbar{display:none}
 
 <header style="max-width:1368px;margin:0 auto;box-sizing:border-box;padding:0 clamp(20px,4.5cqw,64px);height:clamp(64px,6.4cqw,92px);display:flex;align-items:center;justify-content:space-between;gap:16px">
 <a href="#top" aria-label="Recue ana sayfa" style="font-size:clamp(25px,2.1cqw,30px);font-weight:700;letter-spacing:-0.04em;text-decoration:none">recue</a>
-<nav aria-label="Ana menü" style="display:flex;align-items:center;gap:36px;font-size:15px;font-weight:500">
+<nav class="topnav" aria-label="Ana menü" style="display:flex;align-items:center;gap:36px;font-size:15px;font-weight:500">
 <div class="navlinks" style="display:flex;gap:36px">
 <a href="#understands" style="color:#A1A1A6;text-decoration:none">Nasıl çalışır</a>
 <a href="#features" style="color:#A1A1A6;text-decoration:none">Özellikler</a>
 <a href="#privacy" style="color:#A1A1A6;text-decoration:none">Gizlilik</a>
 </div>
+<a class="langlink" href="../" lang="en" hreflang="en" data-lang="en" style="display:inline-flex;align-items:center;gap:7px;height:44px;color:#A1A1A6;font-size:15px;font-weight:600;text-decoration:none"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>English</a>
 <a href="https://apps.apple.com/app/apple-store/id6758917525?pt=121649044&amp;ct=landing-tr&amp;mt=8" style="display:inline-flex;align-items:center;height:44px;padding:0 22px;border-radius:22px;background:#F5F5F5;color:#0B0B0C;font-weight:600;text-decoration:none">İndir</a>
 </nav>
 </header>
@@ -270,7 +273,7 @@ summary::-webkit-details-marker,.strip::-webkit-scrollbar{display:none}
 <a href="destek.html" style="text-decoration:none">Destek</a>
 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" style="text-decoration:none">Kullanım Koşulları</a>
 <a href="mailto:info@town76labs.com" style="text-decoration:none">info@town76labs.com</a>
-<a href="../" lang="en" style="text-decoration:none;font-weight:600;color:#F5F5F5">English</a>
+<a href="../" lang="en" data-lang="en" style="text-decoration:none;font-weight:600;color:#F5F5F5">English</a>
 </nav>
 <p style="flex-basis:100%;margin:0;font-size:13px;line-height:1.5;color:#8A8A90">Apple, Apple logosu ve iPhone, Apple Inc.’in ABD’de ve diğer ülke ve bölgelerde tescilli ticari markalarıdır. App Store, Apple Inc.’in hizmet markasıdır.</p>
 </div>
